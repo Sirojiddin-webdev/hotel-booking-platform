@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif;
+
+  --color-cream-50: #fffaf3;
+  --color-cream-100: #fdf3e7;
+  --color-sand-100: #f6e9d8;
+  --color-sand-200: #ecd9bd;
+
+  --color-terracotta-50: #fdf1ec;
+  --color-terracotta-100: #fbe0d5;
+  --color-terracotta-400: #ea8a6a;
+  --color-terracotta-500: #e2704b;
+  --color-terracotta-600: #cb5936;
+  --color-terracotta-700: #a8452a;
+
+  --color-teal-50: #eef7f6;
+  --color-teal-100: #d7ece9;
+  --color-teal-400: #4a9d95;
+  --color-teal-500: #2f7d76;
+  --color-teal-600: #23635e;
+  --color-teal-700: #1b4d49;
+  --color-teal-900: #123634;
+
+  --color-ink-700: #4a3f38;
+  --color-ink-800: #362d27;
+  --color-ink-900: #241e1a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream-50 text-ink-800 antialiased;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-primary {
+  @apply btn bg-terracotta-500 text-white shadow-sm hover:bg-terracotta-600 focus-visible:ring-terracotta-400;
+}
+
+.btn-secondary {
+  @apply btn bg-teal-700 text-white shadow-sm hover:bg-teal-600 focus-visible:ring-teal-400;
+}
+
+.btn-outline {
+  @apply btn border border-ink-800/15 bg-white text-ink-800 hover:bg-sand-100 focus-visible:ring-teal-400;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-ink-800/15 bg-white px-4 py-2.5 text-sm text-ink-900 placeholder:text-ink-700/50 focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-100;
+}
+
+.field-label {
+  @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-700/70;
+}
+
+.card {
+  @apply rounded-2xl border border-ink-800/10 bg-white shadow-sm;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-ink-800/15;
+}

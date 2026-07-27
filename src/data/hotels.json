@@ -1,0 +1,204 @@
+[
+  {
+    "id": "santorini-azure",
+    "name": "Grand Azure Resort",
+    "city": "Santorini",
+    "country": "Greece",
+    "location": "Santorini, Greece",
+    "pricePerNight": 320,
+    "rating": 4.8,
+    "reviewCount": 412,
+    "amenities": ["Infinity Pool", "Free WiFi", "Spa & Wellness", "Sea View", "Free Breakfast"],
+    "description": "Perched on the caldera cliffs of Santorini, Grand Azure Resort pairs whitewashed Cycladic architecture with sweeping views of the Aegean Sea. Watch the famous sunset from your private terrace, unwind at the infinity pool, and enjoy locally inspired cuisine at the on-site restaurant.",
+    "seed": "santorini-azure",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "caldera-view", "name": "Caldera View Room", "price": 320, "capacity": 2, "description": "Elegant room with a private balcony overlooking the caldera and the sea beyond." },
+      { "id": "honeymoon-suite", "name": "Honeymoon Suite", "price": 480, "capacity": 2, "description": "Spacious suite with a private plunge pool and uninterrupted sunset views." },
+      { "id": "family-villa", "name": "Family Villa", "price": 610, "capacity": 4, "description": "Two-bedroom villa with a living area, kitchenette, and terrace for the whole family." }
+    ]
+  },
+  {
+    "id": "tokyo-meridian",
+    "name": "The Meridian Tokyo",
+    "city": "Tokyo",
+    "country": "Japan",
+    "location": "Shinjuku, Tokyo, Japan",
+    "pricePerNight": 280,
+    "rating": 4.6,
+    "reviewCount": 587,
+    "amenities": ["Free WiFi", "Fitness Center", "Bar & Lounge", "Airport Shuttle", "Room Service"],
+    "description": "A sleek high-rise hotel in the heart of Shinjuku, The Meridian Tokyo offers effortless access to the city's rail network, neon-lit streets, and skyline views from every room. Perfect for business travelers and explorers alike.",
+    "seed": "tokyo-meridian",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "city-standard", "name": "Standard City Room", "price": 280, "capacity": 2, "description": "Compact, thoughtfully designed room with skyline views and a workspace." },
+      { "id": "skyline-deluxe", "name": "Skyline Deluxe", "price": 365, "capacity": 2, "description": "Higher floor room with floor-to-ceiling windows and a deep soaking tub." }
+    ]
+  },
+  {
+    "id": "dubai-sahara",
+    "name": "Sahara Palm Hotel",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "location": "Downtown Dubai, UAE",
+    "pricePerNight": 410,
+    "rating": 4.9,
+    "reviewCount": 923,
+    "amenities": ["Rooftop Pool", "Free WiFi", "Spa & Wellness", "Valet Parking", "Free Breakfast", "Bar & Lounge"],
+    "description": "Sahara Palm Hotel is a five-star landmark in Downtown Dubai with views of the Burj Khalifa. Guests enjoy a rooftop infinity pool, a full-service spa, and some of the city's finest dining, all just steps from The Dubai Mall.",
+    "seed": "dubai-sahara",
+    "imageCount": 5,
+    "roomTypes": [
+      { "id": "deluxe-king", "name": "Deluxe King Room", "price": 410, "capacity": 2, "description": "Refined room with a king bed and views of the Downtown skyline." },
+      { "id": "burj-view-suite", "name": "Burj View Suite", "price": 640, "capacity": 3, "description": "Corner suite with a separate lounge and direct views of the Burj Khalifa." },
+      { "id": "royal-suite", "name": "Royal Suite", "price": 950, "capacity": 4, "description": "The hotel's signature suite with a private butler and rooftop terrace access." }
+    ]
+  },
+  {
+    "id": "paris-riverside",
+    "name": "Riverside Boutique Inn",
+    "city": "Paris",
+    "country": "France",
+    "location": "Le Marais, Paris, France",
+    "pricePerNight": 190,
+    "rating": 4.4,
+    "reviewCount": 348,
+    "amenities": ["Free WiFi", "Free Breakfast", "Pet Friendly", "Bar & Lounge"],
+    "description": "Tucked into a quiet street in Le Marais, Riverside Boutique Inn blends 19th-century charm with modern comforts. Cobblestone cafes, art galleries, and the Seine are all within a short stroll.",
+    "seed": "paris-riverside",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "classic-double", "name": "Classic Double Room", "price": 190, "capacity": 2, "description": "Cozy room with herringbone floors and a Juliet balcony." },
+      { "id": "atelier-suite", "name": "Atelier Suite", "price": 275, "capacity": 3, "description": "Loft-style suite with exposed beams and a small sitting area." }
+    ]
+  },
+  {
+    "id": "capetown-horizon",
+    "name": "Cape Horizon Lodge",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "location": "Camps Bay, Cape Town, South Africa",
+    "pricePerNight": 150,
+    "rating": 4.5,
+    "reviewCount": 276,
+    "amenities": ["Beach Access", "Free WiFi", "Free Breakfast", "Fitness Center", "Pet Friendly"],
+    "description": "Cape Horizon Lodge sits just steps from the white sands of Camps Bay, with the Twelve Apostles mountain range as a dramatic backdrop. Relaxed, airy rooms open onto the lodge's palm-fringed pool deck.",
+    "seed": "capetown-horizon",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "garden-room", "name": "Garden Room", "price": 150, "capacity": 2, "description": "Ground-floor room opening onto the tropical garden courtyard." },
+      { "id": "mountain-view", "name": "Mountain View Room", "price": 195, "capacity": 2, "description": "Upper floor room framing views of the Twelve Apostles." },
+      { "id": "beach-suite", "name": "Beach Suite", "price": 260, "capacity": 4, "description": "Two-room suite with a private deck facing the Atlantic." }
+    ]
+  },
+  {
+    "id": "bali-serenity",
+    "name": "Bali Serenity Villas",
+    "city": "Ubud",
+    "country": "Indonesia",
+    "location": "Ubud, Bali, Indonesia",
+    "pricePerNight": 175,
+    "rating": 4.7,
+    "reviewCount": 501,
+    "amenities": ["Private Pool", "Free WiFi", "Spa & Wellness", "Free Breakfast", "Rice Field View"],
+    "description": "Surrounded by terraced rice paddies and tropical gardens, Bali Serenity Villas offers a peaceful escape with private pools, open-air bathrooms, and daily yoga sessions overlooking the valley.",
+    "seed": "bali-serenity",
+    "imageCount": 5,
+    "roomTypes": [
+      { "id": "jungle-villa", "name": "Jungle Pool Villa", "price": 175, "capacity": 2, "description": "One-bedroom villa with a private plunge pool tucked among the palms." },
+      { "id": "rice-field-villa", "name": "Rice Field Villa", "price": 230, "capacity": 3, "description": "Villa with an elevated deck looking directly over the rice terraces." }
+    ]
+  },
+  {
+    "id": "newyork-skyline",
+    "name": "Manhattan Skyline Hotel",
+    "city": "New York",
+    "country": "United States",
+    "location": "Midtown, New York, USA",
+    "pricePerNight": 350,
+    "rating": 4.3,
+    "reviewCount": 1204,
+    "amenities": ["Free WiFi", "Fitness Center", "Room Service", "Bar & Lounge", "Business Center"],
+    "description": "Steps from Times Square and Central Park, Manhattan Skyline Hotel puts the entire city within reach. Floor-to-ceiling windows frame the skyline from every room, and the rooftop bar is a favorite for evening cocktails.",
+    "seed": "newyork-skyline",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "midtown-queen", "name": "Midtown Queen Room", "price": 350, "capacity": 2, "description": "Efficient, stylish room ideal for exploring the city on foot." },
+      { "id": "central-park-suite", "name": "Central Park Suite", "price": 520, "capacity": 3, "description": "Corner suite with partial park views and a separate living space." }
+    ]
+  },
+  {
+    "id": "rome-piazza",
+    "name": "Roman Piazza Suites",
+    "city": "Rome",
+    "country": "Italy",
+    "location": "Trastevere, Rome, Italy",
+    "pricePerNight": 210,
+    "rating": 4.5,
+    "reviewCount": 389,
+    "amenities": ["Free WiFi", "Free Breakfast", "Rooftop Terrace", "Air Conditioning"],
+    "description": "Set in the cobbled lanes of Trastevere, Roman Piazza Suites offers a rooftop terrace with views over the city's terracotta rooftops, along with warm, art-filled interiors inspired by Roman antiquity.",
+    "seed": "rome-piazza",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "trastevere-classic", "name": "Trastevere Classic Room", "price": 210, "capacity": 2, "description": "Warm, art-filled room steps from the piazza's cafes." },
+      { "id": "terrace-suite", "name": "Rooftop Terrace Suite", "price": 295, "capacity": 3, "description": "Top-floor suite with private access to the rooftop terrace." }
+    ]
+  },
+  {
+    "id": "cusco-andes",
+    "name": "Andes Mountain Retreat",
+    "city": "Cusco",
+    "country": "Peru",
+    "location": "Sacred Valley, Cusco, Peru",
+    "pricePerNight": 130,
+    "rating": 4.6,
+    "reviewCount": 214,
+    "amenities": ["Free WiFi", "Free Breakfast", "Mountain View", "Fireplace", "Airport Shuttle"],
+    "description": "Set within the Sacred Valley at the foot of the Andes, this retreat offers rustic-luxe rooms with wood-burning fireplaces, locally grown breakfasts, and easy access to Incan ruins and hiking trails.",
+    "seed": "cusco-andes",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "valley-room", "name": "Valley View Room", "price": 130, "capacity": 2, "description": "Warm, wood-paneled room with a private fireplace and valley views." },
+      { "id": "adobe-suite", "name": "Adobe Suite", "price": 185, "capacity": 4, "description": "Larger suite built in traditional adobe style with a sitting room." }
+    ]
+  },
+  {
+    "id": "maldives-coral",
+    "name": "Coral Bay Resort",
+    "city": "Malé",
+    "country": "Maldives",
+    "location": "South Malé Atoll, Maldives",
+    "pricePerNight": 480,
+    "rating": 4.9,
+    "reviewCount": 671,
+    "amenities": ["Overwater Bungalow", "Private Pool", "Free WiFi", "Spa & Wellness", "Free Breakfast", "Snorkeling"],
+    "description": "Coral Bay Resort's overwater bungalows sit above a turquoise lagoon teeming with marine life. Every villa comes with direct lagoon access, a private deck, and glass floor panels for spotting reef fish below.",
+    "seed": "maldives-coral",
+    "imageCount": 5,
+    "roomTypes": [
+      { "id": "lagoon-bungalow", "name": "Overwater Lagoon Bungalow", "price": 480, "capacity": 2, "description": "Classic overwater bungalow with a private deck and direct lagoon steps." },
+      { "id": "sunset-pool-villa", "name": "Sunset Pool Villa", "price": 690, "capacity": 3, "description": "Overwater villa with a private infinity-edge pool facing the sunset." },
+      { "id": "reef-suite", "name": "Reef Grand Suite", "price": 920, "capacity": 4, "description": "The resort's largest villa with two bedrooms and a dedicated butler." }
+    ]
+  },
+  {
+    "id": "marrakech-riad",
+    "name": "Riad Al Bahja",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "location": "Medina, Marrakech, Morocco",
+    "pricePerNight": 140,
+    "rating": 4.4,
+    "reviewCount": 298,
+    "amenities": ["Free WiFi", "Rooftop Terrace", "Free Breakfast", "Courtyard Pool"],
+    "description": "Hidden behind an unmarked door in the Marrakech medina, Riad Al Bahja opens onto a tiled courtyard with a plunge pool and citrus trees. Handwoven textiles and carved plaster ceilings fill every room.",
+    "seed": "marrakech-riad",
+    "imageCount": 4,
+    "roomTypes": [
+      { "id": "courtyard-room", "name": "Courtyard Room", "price": 140, "capacity": 2, "description": "Intimate room overlooking the riad's tiled courtyard and pool." },
+      { "id": "rooftop-suite", "name": "Rooftop Suite", "price": 210, "capacity": 3, "description": "Top-floor suite with direct access to the shared rooftop terrace." }
+    ]
+  }
+]
